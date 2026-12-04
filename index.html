@@ -744,6 +744,15 @@ h2{font-size:2.4rem}
 
 /* Hero workflow: panel wraps every node */
 .hero .dg .panel2{left:calc(22*var(--u));top:calc(52*var(--u));width:calc(640*var(--u));height:calc(510*var(--u))}
+
+
+/* Targeted fixes: keep onboarding circles on one perfectly straight line */
+.steps{position:relative;align-items:flex-start}
+.steps::before{content:"";position:absolute;left:48px;right:48px;top:27px;height:2px;background:#d6c9f7;z-index:0;pointer-events:none}
+.step+.step::before{content:none}
+.step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;align-self:flex-start;padding-top:0}
+.step b{position:relative;z-index:2;display:grid;place-items:center;flex:0 0 54px;width:54px;height:54px;margin:0 auto 14px;transform:none!important;translate:none!important}
+.dg.dk .panel2{height:calc(510*var(--u))}
 </style>
 </head>
 <body>
